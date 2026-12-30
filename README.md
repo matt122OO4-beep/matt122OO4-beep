@@ -38,5 +38,3 @@ researcher's verified donation channels.
 ## WEBSITE
 
 [Machine Spirituality Benchmark](https://machinespirituality.org)
-
-*Unofficial research overview.*
